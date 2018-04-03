@@ -7,7 +7,7 @@ Ce wiki vous présentera (tant bien que mal) ce qui est fait ici et comment vous
 Ce projet fait suite à une innovation publiée par Chang sur le forum Cyclurba [ici](http://cyclurba.fr/forum/407887/motoriser-vn-lo-alternateur-voiture.html?discussionID=17333#msg407887). 
 Chang a converti un alternateur de voiture en moteur électrique pour vélo. C'est une idée qui permet de s'équiper pour très peu d'argent d'un moteur puissant et résistant ! 
 
-Pour utiliser l'alternateur comme moteur, Chang alimente l'induit de celui-ci en continu à une tension d'environ 12V. Cela offre un bon rapport couple/vitesse. 
+Pour utiliser l'alternateur comme moteur, Chang alimente l'induit de celui-ci en continu à une tension d'environ 12V. Cela offre un bon rapport couple/vitesse, mais sûrement pas optimal. 
 
 Ce projet vise à fabriquer une unité de contrôle de l'induit capable de modifier dynamiquement sa tension en fonction du régime et d'autres conditions. De cette façon, on peut optimiser la vitesse, le couple, et l'efficacité énergétique de l'alternateur-moteur à tout moment ! 
 
