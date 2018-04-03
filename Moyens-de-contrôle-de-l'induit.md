@@ -2,6 +2,7 @@ Alternator-autocontrol propose 3 moyens de piloter l'induit de votre alternateur
 - Direct PWM
 - Digital Pot
 - Brushed ESC
+
 Chacun a ses avantages et inconvenants détaillés ci dessous. 
 
 ### Direct PWM
