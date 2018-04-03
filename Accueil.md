@@ -5,4 +5,4 @@ Ce wiki vous présentera (tant bien que mal) ce qui est fait ici et comment vous
 ## Réaliser votre système d'auto pilotage d'induit 
 ### choix techniques : 
 Vous devez d'abord faire certains choix techniques : 
-- Choisir un moyen de contrôle de l'induit
+- Choisir un [moyen de contrôle de l'induit](Moyens de contrôle de l'induit)
