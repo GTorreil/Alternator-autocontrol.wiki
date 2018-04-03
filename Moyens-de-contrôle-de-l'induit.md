@@ -11,7 +11,7 @@ La méthode Direct PWM consiste à piloter l'induit par commutation générée p
 - **Inconveignants :** La fréquence de communtation est lente (~60Hz). Cela peut être bruyant. 
 - **Résolution de contrôle :** 256 points
 
-### Digital Pot (en développement)
+### Digital Pot (en développement -- j'attends toujours mes digital pots par la poste..)
 La méthode Digital Pot utilise un potentiomètre numérique pour commander une carte de contrôle DC. 
 - **Avantages :** Haute fréquence de découpage. C'est robuste (pilotage séparé) et c'est modulaire. 
 - **Inconveignants :** Un peu moins résolu que les autres méthodes. (mais toujours bien suffisant)
