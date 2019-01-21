@@ -13,15 +13,15 @@ La méthode Direct PWM consiste à piloter l'induit par commutation générée p
 
 ### Digital Pot (en développement -- j'attends toujours mes digital pots par la poste.. 📦 )
 La méthode Digital Pot utilise un potentiomètre numérique pour commander une carte de contrôle DC. 
-- **Avantages :** Haute fréquence de découpage. C'est robuste (pilotage séparé) et c'est modulaire. 
-- **Inconveignants :** Un peu moins résolu que les autres méthodes. (mais toujours bien suffisant)
+- **Avantages :** Haute fréquence de découpage, robuste (pilotage séparé), modulaire. 
+- **Inconveignants :** Moins résolu que les autres méthodes. Pilotage plus complexe. 
 - **Résolution de contrôle :** 100 points
 
 
 ### Brushed ESC (! Non testé !) 🛩 
 La méthode Brushed ESC permet d'utiliser un esc pour moteur DC (brushed). 
 - **Avantages :** Comme le Digital Pot, mais plus simple à brancher. 
-- **Inconveignants :** Assez susceptible de poser des problèmes dûs la calibration de l'entrée...
+- **Inconveignants :** Susceptible de poser des problèmes de comm (calibration de l'entrée...), fréquence de découpage inconnue. 
 - **Résolution de contrôle :** 180 points
 
 *La fonctionnalité a bien été écrite dans le firmware, mais je ne l'ai pas testée! (pas d'esc brushed)
